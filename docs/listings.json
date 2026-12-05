@@ -1,5 +1,45 @@
 [
   {
+    "id": "1GYS4RKL4PR324268-1376bf47-eca6",
+    "vin": "1GYS4RKL4PR324268",
+    "year": 2023,
+    "make": "Cadillac",
+    "model": "Escalade ESV",
+    "trim": "Sport Platinum",
+    "price": 64147.0,
+    "miles": 63678,
+    "exterior_color": "Crystal White Tricoat",
+    "interior_color": "Whisper Beige",
+    "drivetrain": "AWD",
+    "transmission": "Automatic",
+    "engine": "6.2L V8",
+    "fuel_type": "Premium Unleaded",
+    "city": "Dallas",
+    "state": "TX",
+    "dealer_name": "North Dallas Cdjr",
+    "dealer_phone": null,
+    "dealer_website": "northdallascdjr.com",
+    "vdp_url": "https://www.northdallascdjr.com/used/CADILLAC/2023-CADILLAC-Escalade-ESV-100de086ac1840f8c4e1df9fa12d4d88.htm",
+    "photos": [
+      "https://images.dealer.com/ddc/vehicles/2023/CADILLAC/Escalade%20ESV/SUV/trim_Sport_Platinum_b354a4/color/Crystal%20White%20Tricoat-G1W-229,227,223-640-en_US.jpg"
+    ],
+    "description": null,
+    "super_cruise": false,
+    "rear_entertainment": false,
+    "title_confirmed": false,
+    "preferred_trim": true,
+    "over_budget": false,
+    "over_budget_amt": 0,
+    "deal_label": "\u2705 OKAY DEAL",
+    "deal_color": "#FFA500",
+    "market_median": 0.0,
+    "savings_pct": null,
+    "search_radius": 50,
+    "days_on_market": 46,
+    "first_seen": "2026-12-05T20:17:14.205676",
+    "last_seen": "2026-12-05T20:17:14.205721"
+  },
+  {
     "id": "1GYS4RKL9PR477325-4708d120-aad8",
     "vin": "1GYS4RKL9PR477325",
     "year": 2023,
@@ -59,9 +99,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 58,
+    "days_on_market": 59,
     "first_seen": "2026-12-04T20:39:25.324754",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4MKL2PR348846-ca3cd35f-5755",
@@ -99,9 +139,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 209,
+    "days_on_market": 210,
     "first_seen": "2026-12-04T07:43:18.139480",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4RKL1PR433836-a5299017-a5bf",
@@ -166,9 +206,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 137,
+    "days_on_market": 138,
     "first_seen": "2026-12-03T06:54:38.268733",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4RKL5PR405280-9ee601f3-442d",
@@ -224,9 +264,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 73,
+    "days_on_market": 74,
     "first_seen": "2026-12-03T06:54:35.826540",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4RKL6PR314261-f75430dc-7123",
@@ -313,9 +353,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 100,
-    "days_on_market": 142,
+    "days_on_market": 143,
     "first_seen": "2026-12-01T01:44:01.115887",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4MKL9PR132301-85170212-4971",
@@ -414,9 +454,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 62,
+    "days_on_market": 63,
     "first_seen": "2026-12-01T01:43:59.932872",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4RKL2PR552091-62b7d25e-0e39",
@@ -531,9 +571,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 60,
+    "days_on_market": 61,
     "first_seen": "2026-11-24T09:37:37.338062",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4MKLXNR322976-cc11f8ea-0f52",
@@ -571,9 +611,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 28,
+    "days_on_market": 29,
     "first_seen": "2026-11-24T09:37:36.230659",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   },
   {
     "id": "1GYS4RKL7PR204450-a7ebfd6d-07a3",
@@ -611,8 +651,8 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 111,
+    "days_on_market": 112,
     "first_seen": "2026-11-21T19:01:04.278768",
-    "last_seen": "2026-12-05T07:20:07.916924"
+    "last_seen": "2026-12-05T20:17:14.205721"
   }
 ]
