@@ -35,9 +35,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 46,
+    "days_on_market": 47,
     "first_seen": "2026-12-05T20:17:14.205676",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4RKL9PR477325-4708d120-aad8",
@@ -99,9 +99,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 59,
+    "days_on_market": 60,
     "first_seen": "2026-12-04T20:39:25.324754",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4MKL2PR348846-ca3cd35f-5755",
@@ -139,9 +139,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 210,
+    "days_on_market": 211,
     "first_seen": "2026-12-04T07:43:18.139480",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4RKL1PR433836-a5299017-a5bf",
@@ -206,9 +206,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 138,
+    "days_on_market": 139,
     "first_seen": "2026-12-03T06:54:38.268733",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4RKL5PR405280-9ee601f3-442d",
@@ -264,9 +264,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 74,
+    "days_on_market": 75,
     "first_seen": "2026-12-03T06:54:35.826540",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4RKL6PR314261-f75430dc-7123",
@@ -353,9 +353,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 100,
-    "days_on_market": 143,
+    "days_on_market": 144,
     "first_seen": "2026-12-01T01:44:01.115887",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4MKL9PR132301-85170212-4971",
@@ -454,9 +454,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 63,
+    "days_on_market": 64,
     "first_seen": "2026-12-01T01:43:59.932872",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4RKL2PR552091-62b7d25e-0e39",
@@ -571,9 +571,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 61,
+    "days_on_market": 62,
     "first_seen": "2026-11-24T09:37:37.338062",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4MKLXNR322976-cc11f8ea-0f52",
@@ -611,9 +611,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 29,
+    "days_on_market": 30,
     "first_seen": "2026-11-24T09:37:36.230659",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   },
   {
     "id": "1GYS4RKL7PR204450-a7ebfd6d-07a3",
@@ -651,8 +651,8 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 112,
+    "days_on_market": 113,
     "first_seen": "2026-11-21T19:01:04.278768",
-    "last_seen": "2026-12-06T07:06:57.885420"
+    "last_seen": "2026-12-06T20:17:51.871050"
   }
 ]
