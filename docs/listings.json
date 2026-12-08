@@ -35,9 +35,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 47,
+    "days_on_market": 48,
     "first_seen": "2026-12-05T20:17:14.205676",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4RKL9PR477325-4708d120-aad8",
@@ -99,9 +99,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 60,
+    "days_on_market": 61,
     "first_seen": "2026-12-04T20:39:25.324754",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4MKL2PR348846-ca3cd35f-5755",
@@ -139,9 +139,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 211,
+    "days_on_market": 212,
     "first_seen": "2026-12-04T07:43:18.139480",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4RKL1PR433836-a5299017-a5bf",
@@ -206,9 +206,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 139,
+    "days_on_market": 140,
     "first_seen": "2026-12-03T06:54:38.268733",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4RKL5PR405280-9ee601f3-442d",
@@ -264,9 +264,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 75,
+    "days_on_market": 76,
     "first_seen": "2026-12-03T06:54:35.826540",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4RKL6PR314261-f75430dc-7123",
@@ -353,110 +353,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 100,
-    "days_on_market": 144,
+    "days_on_market": 145,
     "first_seen": "2026-12-01T01:44:01.115887",
-    "last_seen": "2026-12-07T07:43:55.848777"
-  },
-  {
-    "id": "1GYS4MKL9PR132301-85170212-4971",
-    "vin": "1GYS4MKL9PR132301",
-    "year": 2023,
-    "make": "Cadillac",
-    "model": "Escalade ESV",
-    "trim": "Premium Luxury Platinum",
-    "price": 65999.0,
-    "miles": 32419,
-    "exterior_color": "Radiant Red Tintcoat",
-    "interior_color": "Jet Black",
-    "drivetrain": "AWD",
-    "transmission": "Automatic",
-    "engine": "6.2L V8",
-    "fuel_type": "Premium Unleaded",
-    "city": "Lewisville",
-    "state": "TX",
-    "dealer_name": "Maverick Motors",
-    "dealer_phone": "972-945-5005",
-    "dealer_website": "maverickmotorsdfw.com",
-    "vdp_url": "https://maverickmotorsdfw.com/used/Cadillac/2023-Cadillac-Escalade-ESV-bbeca05eac181692208c0f6f4f9793ce.htm",
-    "photos": [
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0016/62acd1a893fd0c6f298c80122d18cae1x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1531/429b079a0e0732db43013f5a270a5788x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0260/aeeaa7b871e5196e6fe21ec3c07854cdx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0448/6277683c7734e1a1f703e6c0c205d3b9x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0459/300633d850c21c609aebcfa9dda032f6x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0006/9810e9eb00920c70fc8fed510b1fc666x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0373/efac8717f5b41ebd45aaea2ded2edc68x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0042/dbe06538588e053b032179ae931b5a31x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1757/072367c3aefb8fb9cf37940b0897d076x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1084/a7f6b462cc6c4abb25c1a92114490c9dx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1597/5c9452e51e7528e8eb81bc3096fd5d83x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1905/028475305a323f1ab508c0fa3456dcfex.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0390/547aa9a16b0ce378b0d94d18f478cff6x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0740/5d39a4aa500f60bec3560b2ff131915cx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0406/6423c555ed9bbe770e5ee52444a6172ex.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1493/ac04383cb09931ecd95d168f9e78b42cx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1501/fb4b7482b3810a6ce06c88587f85f0c0x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0241/371af8f2ee98a98d51da28166f660255x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0249/6000d9e2b0c6ae42275f4a609a992578x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0703/e211f229605efbe6d7aff01c4ad25591x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0420/65750b6bbb0a2930a9d788dcb3c1ac56x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1014/3a6cf26a946ab7a1566251776c9017dex.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1481/0d673791ea55856f880013f03ad1b370x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1546/2facd7a719a3cee28cefa1524a73be36x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1604/f0cc5a2b91f0e9e45a5f110a8a71758fx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0014/c7eeb0f5b28266a11d58fbd64165b40fx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1405/77fbb94c1cf5a652ef08d316fed74f49x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1902/75a08098a396c41a83476697583828efx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0495/7d0ec4890375ec1d5752351ad6881725x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1132/56a3fbaf7101f69f2998d0530a646dd4x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0484/98ad07c581e50fc438c6445a506fb95ex.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0703/82eb10ce0a53631c30a50173fa70e94cx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1497/f0547399e29e22b3d72c02675fc4ce4dx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0087/b53291559a370e919fad85e2f1a08038x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0756/b747f3b8914c209035f97d7b1a794452x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0636/20e3a08f8554936f2ec0c268602d7b73x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0592/aaf780a1a6cc129a023b6dde0c4473ebx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1155/e03f98d03912ca8a217576ac233a2a81x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0899/ca21dc5b079c575dc7b3b6ff973d129ex.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1232/b1f74560dfdc0b27c14867bab53ae353x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0673/99a0e94422126d02827d64ef67d03e64x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1961/abf7260a04c04b1ebbce7f8ce47718b9x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0935/40ea630cbdf00690e69c9c82133572bcx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0054/4efae09c43cc5eab6696f7112b3d5457x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0434/b240a2e5a8e94bd969468ccdb4c1a439x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0441/19d4648dbb7b0637c82bd14d1ee14622x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0868/4415c35bb9ae914916e119799d658171x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0151/3013cf888423f731f0a4ef5eae18b5b5x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1016/7495c15f406c9f21b7c7bc49e97123fbx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1357/21bcae8e224e38e9bab792563fabca0dx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1074/127cad2e353c82810ed42cffb99306bdx.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1461/8a25529d5d97646d40146dce8570f5c5x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0499/ed050c16ffd8bb876de6df8c9719247ex.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1455/c7959d818599733b373ebcb033c46568x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1719/4e10d22a194c967f60287113965944e7x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0881/92e8cca2915f7e33a594c2db114dd8c7x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0196/cfe4144ac18a0d9524eaebe9ece855d2x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0604/23db2782c4eeaaf1fb742295bb7e11b5x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0645/f0e44da8b177eab84a06e075930f9cb1x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0172/4f2343166ad55c4396d9a3b01822a77ax.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/1009/a0dec11e4214ec11b23388a4f4541e70x.jpg",
-      "https://pictures.dealer.com/m/maverickmotorsdfw/0832/4709a19bfe42c37e01561f05cfa87760x.jpg"
-    ],
-    "description": null,
-    "super_cruise": false,
-    "rear_entertainment": false,
-    "title_confirmed": false,
-    "preferred_trim": false,
-    "over_budget": true,
-    "over_budget_amt": 999,
-    "deal_label": "\ud83d\udd36 NEAR MISS (+$999 over budget)",
-    "deal_color": "#E2724B",
-    "market_median": 0.0,
-    "savings_pct": null,
-    "search_radius": 50,
-    "days_on_market": 64,
-    "first_seen": "2026-12-01T01:43:59.932872",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4RKL2PR552091-62b7d25e-0e39",
@@ -571,9 +470,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 62,
+    "days_on_market": 63,
     "first_seen": "2026-11-24T09:37:37.338062",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4MKLXNR322976-cc11f8ea-0f52",
@@ -611,9 +510,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 30,
+    "days_on_market": 31,
     "first_seen": "2026-11-24T09:37:36.230659",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   },
   {
     "id": "1GYS4RKL7PR204450-a7ebfd6d-07a3",
@@ -651,8 +550,8 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 113,
+    "days_on_market": 114,
     "first_seen": "2026-11-21T19:01:04.278768",
-    "last_seen": "2026-12-07T07:43:55.848777"
+    "last_seen": "2026-12-08T01:46:26.254564"
   }
 ]
