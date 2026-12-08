@@ -35,9 +35,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 48,
+    "days_on_market": 49,
     "first_seen": "2026-12-05T20:17:14.205676",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   },
   {
     "id": "1GYS4RKL9PR477325-4708d120-aad8",
@@ -99,9 +99,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 61,
+    "days_on_market": 62,
     "first_seen": "2026-12-04T20:39:25.324754",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   },
   {
     "id": "1GYS4MKL2PR348846-ca3cd35f-5755",
@@ -139,9 +139,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 212,
+    "days_on_market": 213,
     "first_seen": "2026-12-04T07:43:18.139480",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   },
   {
     "id": "1GYS4RKL1PR433836-a5299017-a5bf",
@@ -206,9 +206,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 140,
+    "days_on_market": 141,
     "first_seen": "2026-12-03T06:54:38.268733",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   },
   {
     "id": "1GYS4RKL5PR405280-9ee601f3-442d",
@@ -264,98 +264,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 76,
+    "days_on_market": 77,
     "first_seen": "2026-12-03T06:54:35.826540",
-    "last_seen": "2026-12-08T01:46:26.254564"
-  },
-  {
-    "id": "1GYS4RKL6PR314261-f75430dc-7123",
-    "vin": "1GYS4RKL6PR314261",
-    "year": 2023,
-    "make": "Cadillac",
-    "model": "Escalade ESV",
-    "trim": "Sport Platinum",
-    "price": 69822.0,
-    "miles": 38873,
-    "exterior_color": "Black Raven",
-    "interior_color": "Jet Black",
-    "drivetrain": "AWD",
-    "transmission": "Automatic",
-    "engine": "6.2L V8",
-    "fuel_type": "Premium Unleaded",
-    "city": "Tyler",
-    "state": "TX",
-    "dealer_name": "Bmw Of Tyler",
-    "dealer_phone": "903-561-7049",
-    "dealer_website": "bmwoftyler.com",
-    "vdp_url": "https://www.bmwoftyler.com/inventory/used-2023-cadillac-escalade-esv-4wd-sport-platinum-4wd-sport-utility-1gys4rkl6pr314261/",
-    "photos": [
-      "https://vehicle-images.carscommerce.inc/4b48-18003134/1GYS4RKL6PR314261/4c036fb61894dddc65bc807e9088f4f4.webp",
-      "https://vehicle-images.carscommerce.inc/3743-18003134/1GYS4RKL6PR314261/07b363a3ed170a3abff6a3777aefc6b5.webp",
-      "https://vehicle-images.carscommerce.inc/eaa7-18003134/1GYS4RKL6PR314261/057dfa2843e51d4888f7d49eb4fbf4fe.webp",
-      "https://vehicle-images.carscommerce.inc/fe23-18003134/1GYS4RKL6PR314261/9c2eb7c4f32249f60f5eae294ce61c52.webp",
-      "https://vehicle-images.carscommerce.inc/cd7a-18003134/1GYS4RKL6PR314261/eb7c50bcaeaefc56aad5efd46bd778dd.webp",
-      "https://vehicle-images.carscommerce.inc/a864-18003134/1GYS4RKL6PR314261/0489dd89e7cd8df9bcc927f4307518ea.webp",
-      "https://vehicle-images.carscommerce.inc/c67c-18003134/1GYS4RKL6PR314261/89b43fce0a6bc600ba2f395721e85ef8.webp",
-      "https://vehicle-images.carscommerce.inc/a04d-18003134/1GYS4RKL6PR314261/33338f2395a8fd5b777987d3b363c85d.webp",
-      "https://vehicle-images.carscommerce.inc/7cd9-18003134/1GYS4RKL6PR314261/3eecfa6bc343244df643dba0e7399d2b.webp",
-      "https://vehicle-images.carscommerce.inc/9edf-18003134/1GYS4RKL6PR314261/6c0d1b6c328f65e3b7f03694844ab522.webp",
-      "https://vehicle-images.carscommerce.inc/2e1c-18003134/1GYS4RKL6PR314261/5569e14b31b5e250b42e3b6f09a00e04.webp",
-      "https://vehicle-images.carscommerce.inc/40e9-18003134/1GYS4RKL6PR314261/057d37f38ffcb8de2fd2c96b4eb12a16.webp",
-      "https://vehicle-images.carscommerce.inc/a5d9-18003134/1GYS4RKL6PR314261/54d528d2155ddf616b19341d4d7cd1d6.webp",
-      "https://vehicle-images.carscommerce.inc/d937-18003134/1GYS4RKL6PR314261/143a762e7b604510d56b74110c979728.webp",
-      "https://vehicle-images.carscommerce.inc/8f32-18003134/1GYS4RKL6PR314261/8379030123193826c38882d62c7ef257.webp",
-      "https://vehicle-images.carscommerce.inc/1a6e-18003134/1GYS4RKL6PR314261/ee30928da8d4cf44986ae29d802bba23.webp",
-      "https://vehicle-images.carscommerce.inc/f21e-18003134/1GYS4RKL6PR314261/bb1217688ce351397411e20c128ee2c6.webp",
-      "https://vehicle-images.carscommerce.inc/6e77-18003134/1GYS4RKL6PR314261/bdc14a8f4e51f34319a1d7abf31aca89.webp",
-      "https://vehicle-images.carscommerce.inc/a51d-18003134/1GYS4RKL6PR314261/149e60b815e19a36126043b7cf2e8ab1.webp",
-      "https://vehicle-images.carscommerce.inc/aacd-18003134/1GYS4RKL6PR314261/f6c8fe1c48bd0956bacfddc81f67c9fd.webp",
-      "https://vehicle-images.carscommerce.inc/dae3-18003134/1GYS4RKL6PR314261/d5ce4b8cb1032b43f1568d3e1c9a9860.webp",
-      "https://vehicle-images.carscommerce.inc/5172-18003134/1GYS4RKL6PR314261/6c6f63945dcd5a92a0eea6a0d63b296b.webp",
-      "https://vehicle-images.carscommerce.inc/2960-18003134/1GYS4RKL6PR314261/bd51ebd5bab3009677d09602e4914fb8.webp",
-      "https://vehicle-images.carscommerce.inc/53ec-18003134/1GYS4RKL6PR314261/eb3227cd13b5b03af748f706029d539d.webp",
-      "https://vehicle-images.carscommerce.inc/f6f4-18003134/1GYS4RKL6PR314261/49d1b74f47b3baca4b35ef6f1f90392f.webp",
-      "https://vehicle-images.carscommerce.inc/ea02-18003134/1GYS4RKL6PR314261/6fa1c83d95ecfa19112619e7b0beda98.webp",
-      "https://vehicle-images.carscommerce.inc/66c8-18003134/1GYS4RKL6PR314261/be037666ee562fbc22b01ee17ff2865a.webp",
-      "https://vehicle-images.carscommerce.inc/52d8-18003134/1GYS4RKL6PR314261/5e1ddb196c25c26584676163cd2eccfe.webp",
-      "https://vehicle-images.carscommerce.inc/ac82-18003134/1GYS4RKL6PR314261/b810a22ea890aea412005f372bd55923.webp",
-      "https://vehicle-images.carscommerce.inc/ba21-18003134/1GYS4RKL6PR314261/a6b51129b2c615c0b88769537f79db6b.webp",
-      "https://vehicle-images.carscommerce.inc/1e0a-18003134/1GYS4RKL6PR314261/1fa0bb5920b11a57fd109b24fec619e7.webp",
-      "https://vehicle-images.carscommerce.inc/51af-18003134/1GYS4RKL6PR314261/6be4fe63cb3149483e9d8935516aced5.webp",
-      "https://vehicle-images.carscommerce.inc/dfbd-18003134/1GYS4RKL6PR314261/bb3006700b15f86dc66a5be0a0dadade.webp",
-      "https://vehicle-images.carscommerce.inc/2498-18003134/1GYS4RKL6PR314261/b3f95d13e64ff485cff2c38ffaa48fbf.webp",
-      "https://vehicle-images.carscommerce.inc/1b6c-18003134/1GYS4RKL6PR314261/d0de5576244ac424b11b40aabaa4e3f7.webp",
-      "https://vehicle-images.carscommerce.inc/960b-18003134/1GYS4RKL6PR314261/493a7223830c1cd3bac62c44f61e4766.webp",
-      "https://vehicle-images.carscommerce.inc/d889-18003134/1GYS4RKL6PR314261/7f864864f8e017d8751160aecb54dfd8.webp",
-      "https://vehicle-images.carscommerce.inc/3f4c-18003134/1GYS4RKL6PR314261/938a50c6374c6712e480d6bc2a2bfcbd.webp",
-      "https://vehicle-images.carscommerce.inc/44f1-18003134/1GYS4RKL6PR314261/7553365846fcb1ca6e4162fd159db419.webp",
-      "https://vehicle-images.carscommerce.inc/b60b-18003134/1GYS4RKL6PR314261/bcfcc1b95fc3bff77d0ad936eb80587d.webp",
-      "https://vehicle-images.carscommerce.inc/1e8f-18003134/1GYS4RKL6PR314261/25c9403c66bc0fd1c274faffc060baa2.webp",
-      "https://vehicle-images.carscommerce.inc/429e-18003134/1GYS4RKL6PR314261/83bcbfd201bd9177f580fbaaecb830cb.webp",
-      "https://vehicle-images.carscommerce.inc/a262-18003134/1GYS4RKL6PR314261/804e4e7bb95e845df65c47d7e192cb5e.webp",
-      "https://vehicle-images.carscommerce.inc/8b9c-18003134/1GYS4RKL6PR314261/b523d3b52d1194517de7332a2687fb59.webp",
-      "https://vehicle-images.carscommerce.inc/bb77-18003134/1GYS4RKL6PR314261/ba17a954c7ee57090914abeee9db961a.webp",
-      "https://vehicle-images.carscommerce.inc/2565-18003134/1GYS4RKL6PR314261/3895db1e9a42b0399d44ea4b83270e98.webp",
-      "https://vehicle-images.carscommerce.inc/66d1-18003134/1GYS4RKL6PR314261/76841b04a94ff1bff9fc0a92502d4206.webp",
-      "https://vehicle-images.carscommerce.inc/ac31-18003134/1GYS4RKL6PR314261/139443ff117c198b7f117787d17e98ce.webp",
-      "https://vehicle-images.carscommerce.inc/e425-18003134/1GYS4RKL6PR314261/d1076002547c1cf6cab946006b3d1265.webp",
-      "https://vehicle-images.carscommerce.inc/9293-18003134/1GYS4RKL6PR314261/bdc559c5ff2bccd4cd588e73a1dae70d.webp"
-    ],
-    "description": null,
-    "super_cruise": false,
-    "rear_entertainment": false,
-    "title_confirmed": false,
-    "preferred_trim": true,
-    "over_budget": true,
-    "over_budget_amt": 4822,
-    "deal_label": "\ud83d\udd36 NEAR MISS (+$4,822 over budget)",
-    "deal_color": "#E2724B",
-    "market_median": 0.0,
-    "savings_pct": null,
-    "search_radius": 100,
-    "days_on_market": 145,
-    "first_seen": "2026-12-01T01:44:01.115887",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   },
   {
     "id": "1GYS4RKL2PR552091-62b7d25e-0e39",
@@ -470,9 +381,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 63,
+    "days_on_market": 64,
     "first_seen": "2026-11-24T09:37:37.338062",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   },
   {
     "id": "1GYS4MKLXNR322976-cc11f8ea-0f52",
@@ -510,9 +421,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 31,
+    "days_on_market": 32,
     "first_seen": "2026-11-24T09:37:36.230659",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   },
   {
     "id": "1GYS4RKL7PR204450-a7ebfd6d-07a3",
@@ -550,8 +461,8 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 114,
+    "days_on_market": 115,
     "first_seen": "2026-11-21T19:01:04.278768",
-    "last_seen": "2026-12-08T01:46:26.254564"
+    "last_seen": "2026-12-08T18:02:00.371219"
   }
 ]
