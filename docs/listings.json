@@ -62,9 +62,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 145,
+    "days_on_market": 146,
     "first_seen": "2026-12-11T14:46:42.039351",
-    "last_seen": "2026-12-13T04:14:49.047302"
+    "last_seen": "2026-12-13T21:16:00.609277"
   },
   {
     "id": "1GYS4MKL2PR348846-6e0250fb-6527",
@@ -133,9 +133,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 217,
+    "days_on_market": 218,
     "first_seen": "2026-12-11T14:46:40.724134",
-    "last_seen": "2026-12-13T04:14:49.047302"
+    "last_seen": "2026-12-13T21:16:00.609277"
   },
   {
     "id": "1GYS4RKL4PR324268-7a7bd3f3-2ecf",
@@ -205,9 +205,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 53,
+    "days_on_market": 54,
     "first_seen": "2026-12-11T14:46:38.847784",
-    "last_seen": "2026-12-13T04:14:49.047302"
+    "last_seen": "2026-12-13T21:16:00.609277"
   },
   {
     "id": "1GYS4RKL5PR405280-9ee601f3-442d",
@@ -263,9 +263,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 81,
+    "days_on_market": 82,
     "first_seen": "2026-12-03T06:54:35.826540",
-    "last_seen": "2026-12-13T04:14:49.047302"
+    "last_seen": "2026-12-13T21:16:00.609277"
   },
   {
     "id": "1GYS4RKL2PR552091-62b7d25e-0e39",
@@ -380,9 +380,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 68,
+    "days_on_market": 69,
     "first_seen": "2026-11-24T09:37:37.338062",
-    "last_seen": "2026-12-13T04:14:49.047302"
+    "last_seen": "2026-12-13T21:16:00.609277"
   },
   {
     "id": "1GYS4RKL7PR204450-a7ebfd6d-07a3",
@@ -420,8 +420,8 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 119,
+    "days_on_market": 120,
     "first_seen": "2026-11-21T19:01:04.278768",
-    "last_seen": "2026-12-13T04:14:49.047302"
+    "last_seen": "2026-12-13T21:16:00.609277"
   }
 ]
