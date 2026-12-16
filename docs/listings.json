@@ -1,5 +1,45 @@
 [
   {
+    "id": "1GYS4MKL6PR293219-1bf71650-f295",
+    "vin": "1GYS4MKL6PR293219",
+    "year": 2023,
+    "make": "Cadillac",
+    "model": "Escalade ESV",
+    "trim": "Premium Luxury Platinum",
+    "price": 62892.0,
+    "miles": 52498,
+    "exterior_color": "Crystal White Tricoat",
+    "interior_color": "Whisper Beige With Gideon Accents",
+    "drivetrain": "AWD",
+    "transmission": "Automatic",
+    "engine": "6.2L V8",
+    "fuel_type": "Premium Unleaded",
+    "city": "Grapevine",
+    "state": "TX",
+    "dealer_name": "Mercedes-benz Of Grapevine",
+    "dealer_phone": "817-318-7401",
+    "dealer_website": "mbgrapevine.com",
+    "vdp_url": "https://www.mbgrapevine.com/used/CADILLAC/2023-CADILLAC-Escalade-ESV-for-sale-in-Grapevine-TX-6d8928e9ac1857f472ee08645b4990f1.htm",
+    "photos": [
+      "https://pictures.dealer.com/m/mercedesbenzofgrapevinemb/0536/e5363879912fd060c8d7d8c7de95d531x.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024"
+    ],
+    "description": null,
+    "super_cruise": false,
+    "rear_entertainment": false,
+    "title_confirmed": false,
+    "preferred_trim": false,
+    "over_budget": false,
+    "over_budget_amt": 0,
+    "deal_label": "\u2705 OKAY DEAL",
+    "deal_color": "#FFA500",
+    "market_median": 0.0,
+    "savings_pct": null,
+    "search_radius": 50,
+    "days_on_market": 27,
+    "first_seen": "2026-12-16T08:26:44.508026",
+    "last_seen": "2026-12-16T08:26:44.508086"
+  },
+  {
     "id": "1GYS4MKL2PR348846-994fe1dd-e622",
     "vin": "1GYS4MKL2PR348846",
     "year": 2023,
@@ -66,9 +106,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 220,
+    "days_on_market": 221,
     "first_seen": "2026-12-14T13:43:44.679347",
-    "last_seen": "2026-12-15T13:49:07.495517"
+    "last_seen": "2026-12-16T08:26:44.508086"
   },
   {
     "id": "1GYS4RKL1PR433836-5d49b380-9b19",
@@ -133,9 +173,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 148,
+    "days_on_market": 149,
     "first_seen": "2026-12-11T14:46:42.039351",
-    "last_seen": "2026-12-15T13:49:07.495517"
+    "last_seen": "2026-12-16T08:26:44.508086"
   },
   {
     "id": "1GYS4RKL4PR324268-7a7bd3f3-2ecf",
@@ -205,9 +245,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 56,
+    "days_on_market": 57,
     "first_seen": "2026-12-11T14:46:38.847784",
-    "last_seen": "2026-12-15T13:49:07.495517"
+    "last_seen": "2026-12-16T08:26:44.508086"
   },
   {
     "id": "1GYS4RKL5PR405280-9ee601f3-442d",
@@ -263,9 +303,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 84,
+    "days_on_market": 85,
     "first_seen": "2026-12-03T06:54:35.826540",
-    "last_seen": "2026-12-15T13:49:07.495517"
+    "last_seen": "2026-12-16T08:26:44.508086"
   },
   {
     "id": "1GYS4RKL2PR552091-62b7d25e-0e39",
@@ -380,9 +420,9 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 50,
-    "days_on_market": 71,
+    "days_on_market": 72,
     "first_seen": "2026-11-24T09:37:37.338062",
-    "last_seen": "2026-12-15T13:49:07.495517"
+    "last_seen": "2026-12-16T08:26:44.508086"
   },
   {
     "id": "1GYS4RKL7PR204450-a7ebfd6d-07a3",
@@ -420,8 +460,8 @@
     "market_median": 0.0,
     "savings_pct": null,
     "search_radius": 25,
-    "days_on_market": 122,
+    "days_on_market": 123,
     "first_seen": "2026-11-21T19:01:04.278768",
-    "last_seen": "2026-12-15T13:49:07.495517"
+    "last_seen": "2026-12-16T08:26:44.508086"
   }
 ]
